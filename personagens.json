@@ -9,8 +9,8 @@
   {
     "id": 2,
     "name": "Jinx",
-    "selectIcon": "assets/jinx/icon.jpg",
-    "selectedImg": "assets/jinx/image.jpg",
+    "selectIcon": "assets/jinx/icon.png",
+    "selectedImg": "assets/jinx/image.png",
     "audio": "assets/jinx/selected.mp3"
   },
   {
