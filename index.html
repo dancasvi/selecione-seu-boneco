@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tela de Seleção de Personagens</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-dark text-light">
+  <div class="container-fluid py-4">
+    <div class="row g-4">
+      <!-- Painel da esquerda: personagem em corpo inteiro -->
+      <aside class="col-12 col-lg-3">
+        <div class="left-panel p-3 rounded-3">
+          <div class="selected-wrapper">
+            <img id="selectedImage" class="img-fluid d-none" alt="Personagem selecionado" />
+            <div id="placeholderSelected" class="placeholder-selected text-center">
+              <div class="placeholder-inner">
+                <span class="placeholder-emoji">🎮</span>
+                <p>Selecione um personagem</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <h5 id="selectedName" class="mb-0 text-center text-uppercase fw-bold"></h5>
+          </div>
+          <!-- Áudio controlado via JS -->
+          <audio id="voicePlayer" preload="auto"></audio>
+        </div>
+      </aside>
+
+      <!-- Centro: grid com os ícones (5 por linha) -->
+      <main class="col-12 col-lg-6">
+        <div class="panel p-3 rounded-3">
+          <h4 class="mb-3 text-center text-uppercase">Seleção de Personagem</h4>
+
+          <div id="grid" class="character-grid">
+            <!-- Cards dos personagens entram aqui via JS -->
+          </div>
+
+          <div id="gridMessage" class="text-center text-muted small mt-3 d-none"></div>
+        </div>
+      </main>
+
+      <!-- Direita (opcional): dicas/infos -->
+      <aside class="col-12 col-lg-3">
+        <div class="panel p-3 rounded-3">
+          <h6 class="text-uppercase">Dicas</h6>
+          <ul class="small mb-0">
+            <li>Clique em um ícone para visualizar o personagem e ouvir a fala.</li>
+            <li>Use <kbd>Enter</kbd>/<kbd>Espaço</kbd> para selecionar quando focado.</li>
+            <li>Arquivos são carregados de <code>personagens.json</code>.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"></script>
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

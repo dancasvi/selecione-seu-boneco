@@ -1,0 +1,111 @@
+:root{
+  --panel-bg: #111318;
+  --panel-border: #262a33;
+  --accent: #19a1f7;
+  --accent-weak: #19a1f733;
+}
+body{
+  background:
+    radial-gradient(1200px 400px at 10% -10%, #153a59 0%, transparent 60%),
+    radial-gradient(800px 300px at 100% 0%, #2a1f52 0%, transparent 60%),
+    #0b0d12;
+  min-height: 100vh;
+}
+
+/* “cartões” principais */
+.panel, .left-panel{
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 0 0 1px #000 inset, 0 18px 40px rgba(0,0,0,.35);
+}
+
+/* grid central: 5 colunas fixas */
+.character-grid{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 992px){
+  .character-grid{ grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 576px){
+  .character-grid{ grid-template-columns: repeat(3, 1fr); }
+}
+
+/* card do ícone */
+.char-card{
+  position: relative;
+  border: 1px solid var(--panel-border);
+  background: #0f1117;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s;
+  outline: none;
+}
+.char-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  border-color: var(--accent-weak);
+}
+.char-card.active{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-weak);
+}
+.char-thumb{
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  display: block;
+}
+.char-name{
+  position: absolute;
+  left: 8px; right: 8px; bottom: 8px;
+  background: linear-gradient(to top, rgba(0,0,0,.7), rgba(0,0,0,0));
+  padding: 24px 8px 8px 8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .04em;
+}
+
+/* painel esquerdo */
+.selected-wrapper{
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  background: #0f1117;
+  border: 1px dashed #2b2f3a;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.placeholder-selected{
+  color: #adb5bd;
+}
+.placeholder-inner{
+  opacity: .8;
+}
+.placeholder-emoji{
+  font-size: 2rem;
+  display: block;
+  margin-bottom: .25rem;
+}
+
+/* acessibilidade foco teclado */
+.char-card:focus-visible{
+  box-shadow: 0 0 0 3px var(--accent);
+}
+
+/* micro loader */
+.skeleton{
+  background: linear-gradient(90deg, #111319 25%, #1a1f28 37%, #111319 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.2s infinite;
+}
+@keyframes shimmer{
+  0%{background-position: 200% 0;}
+  100%{background-position: -200% 0;}
+}

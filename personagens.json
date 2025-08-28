@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Lucian",
+    "selectIcon": "assets/lucian/icon.png",
+    "selectedImg": "assets/lucian/image.jpg",
+    "audio": "assets/lucian/selected.mp3"
+  },
+  {
+    "id": 2,
+    "name": "Jinx",
+    "selectIcon": "assets/jinx/icon.jpg",
+    "selectedImg": "assets/jinx/image.jpg",
+    "audio": "assets/jinx/selected.mp3"
+  },
+  {
+    "id": 3,
+    "name": "Garen",
+    "selectIcon": "assets/garen/icon.jpg",
+    "selectedImg": "assets/garen/image.jpg",
+    "audio": "assets/garen/selected.mp3"
+  },
+  {
+    "id": 4,
+    "name": "Ahri",
+    "selectIcon": "assets/ahri/icon.jpg",
+    "selectedImg": "assets/ahri/image.jpg",
+    "audio": "assets/ahri/selected.mp3"
+  },
+  {
+    "id": 5,
+    "name": "Vi",
+    "selectIcon": "assets/vi/icon.jpg",
+    "selectedImg": "assets/vi/image.jpg",
+    "audio": "assets/vi/selected.mp3"
+  },
+  {
+    "id": 6,
+    "name": "Darius",
+    "selectIcon": "assets/darius/icon.jpg",
+    "selectedImg": "assets/darius/image.jpg",
+    "audio": "assets/darius/selected.mp3"
+  }
+]
